@@ -25,18 +25,17 @@ Upcoming Schedule:
    * - **Date**
      - **Presenter**
      - **Details**
-   * - 12-01-2026
-     - All members
-     - Progress Update
-   * - 12-08-2026
+   * - 12-22-2026
      - Zihan Li
      - Journal club
-   * - 12-15-2026
+   * - 12-29-2026
      - All members
-     - Progress Update
-   * - 12-22-2026
+     - Progress update
+   * - 01-05-2026
      - Jingyi Liu
      - Journal club
-
+   * - 01-12-2026
+     - All members
+     - Progress update
 
 Feel free to read the paper in advance. Please contact Zihan regarding matters related to group meetings.
