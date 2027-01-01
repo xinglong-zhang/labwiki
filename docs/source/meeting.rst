@@ -25,16 +25,16 @@ Upcoming Schedule:
    * - **Date**
      - **Presenter**
      - **Details**
-   * - 01-08-2026
+   * - 01-08-2027
      - Zihan Li
      - Journal club
-   * - 01-15-2026
+   * - 01-15-2027
      - All members
      - Progress update
-   * - 01-22-2026
+   * - 01-22-2027
      - Jingyi Liu and Zihan Li   
      - report
-   * - 01-29-2026
+   * - 01-29-2027
      - All members
      - Progress update
 
